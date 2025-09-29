@@ -1,0 +1,9 @@
+:root {
+  --radius: 12px;
+}
+
+.container { @apply max-w-7xl; }
+
+html, body { height: 100%; }
+
+body { @apply bg-white text-slate-900 antialiased; }
